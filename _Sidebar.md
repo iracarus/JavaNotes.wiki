@@ -2,6 +2,6 @@
 ## [Relational Operators](https://github.com/iracarus/JavaNotes/wiki/Relational-Operators)
 ## instanceOf Operator
 
-OOPs Concepts
+# OOPs Concepts
 ## Inheritance 
 ## Polymorphism
