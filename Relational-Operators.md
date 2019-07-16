@@ -1,4 +1,5 @@
 * We can apply Relational Operators for every primitive type except Boolean.
+[Relational Operators](https://gist.github.com/iracarus/2fd3f6ca613286dc3b628dd34289d3c7)
 > @Test
     public void relationalOperators()
     {
