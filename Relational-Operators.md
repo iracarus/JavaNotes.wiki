@@ -1,6 +1,7 @@
 * We can apply Relational Operators for every primitive type except Boolean.
 
 ***
+![Relational Operators](https://github.com/iracarus/JavaNotes/blob/master/Screenshot%202019-07-16%2012.48.03.png)
 
 [Relational Operators](https://gist.github.com/iracarus/2fd3f6ca613286dc3b628dd34289d3c7)
 > @Test
